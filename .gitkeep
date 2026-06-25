@@ -1,0 +1,2 @@
+# Optional: add .mp3 or .wav files for custom sound effects
+# The site uses Web Audio API beeps by default
